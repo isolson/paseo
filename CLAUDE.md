@@ -205,3 +205,9 @@ The app runs on iOS, Android, web (browser), and web (Electron desktop). Code is
 ## Debugging
 
 Find the complete daemon logs and traces in the $PASEO_HOME/daemon.log
+
+## Fork-local internal documentation
+
+Default to no new internal prose. Read code, callers and tests. Encode rules in code, tests or config. Track goals, plans and progress in the fork owner's private issue tracker. Keep these rules fork-local. Never send them or internal plans upstream. Preserve upstream docs/ and indexing requirements.
+
+When behavior changes, update only the affected user guides, documented outcomes and contracts. Preserve safety, recovery and consumer instructions for readers without source access.
